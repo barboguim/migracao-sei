@@ -12,13 +12,13 @@ e-CIGA e leva os processos em curso para o SEI-Niterói. Esta nota traduz essa m
 servidor do UDU precisa fazer, processo a processo.
 
 Cada servidor conduz pessoalmente a transição dos processos do e-CIGA que estão sob sua
-responsabilidade. Restam **26 processos do e-CIGA em aberto** no registro de
+responsabilidade. Restam **25 processos do e-CIGA em aberto** no registro de
 distribuição do UDU, em três situações:
 
 | Situação | Processos | O que exige |
 |---|---|---|
 | **A** — autuados pela SMU, carga em caixa do UDU | 9 | migrar para o SEI |
-| **B** — autuados por outro órgão, carga em caixa do UDU | 9 | instruir e devolver à origem |
+| **B** — autuados por outro órgão, carga em caixa do UDU | 8 | instruir e devolver à origem |
 | **C** — carga fora do UDU (outro órgão ou outro setor da SMU) | 8 | conferência de baixa (seção 5) |
 
 ---
@@ -117,7 +117,7 @@ que gera QR Code.
 
 ## 4. Situação B — instruir e devolver ao órgão de origem
 
-Nove processos estão na carga do UDU mas foram autuados por outro órgão (PGM, Procuradoria Fiscal,
+Oito processos estão na carga do UDU mas foram autuados por outro órgão (PGM, Procuradoria Fiscal,
 CGM, SMARHS). Neles o UDU é unidade consultada, não unidade autuadora.
 
 **Não abra processo no SEI para estes.** Conclua a análise, produza a manifestação e devolva o
@@ -131,7 +131,6 @@ a unidade autuadora que decide sobre as peças históricas e responde pela conti
 | 9900242813/2025 | Larissa | — | PGM — Procuradoria Fiscal | Localização | SMU — UDPE | 157 dias |
 | 9900020872/2026 | Agnis | — | CGM — Ouvidoria | Logradouro | SMU — UGA Gabinete | 132 dias |
 | 9900228662/2025 | Larissa | — | PGM — Procuradoria Fiscal | Localização | SMU — USPA Protocolo Geral | 92 dias |
-| 9900062633/2026 | em tratamento pela chefia | — | PGM — Núcleo de Apoio Adm. | UDU Departamento | SMU — ASSUGA | 87 dias |
 | 9900238472/2025 | Pedro | — | PGM — PPMU Patrimônio | Zoneamento | SMU — UDPE Diretoria | 38 dias |
 | 9900006819/2025 | Pedro | — | PGM — PPMU Patrimônio | Localização | SMU — ASSUGA | 17 dias |
 | 9900036161/2026 | Ana Paula | — | CGM — Ouvidoria | Localização | SMU — UDF Fiscalização de Obras | 2 dias |
