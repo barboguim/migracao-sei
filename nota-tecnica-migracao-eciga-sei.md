@@ -23,12 +23,6 @@ distribuição do UDU, em três situações:
 - Registro de distribuição do UDU no Portal, conferido processo a processo no e-CIGA em
   27/11/2026: é essa conferência que indica em que caixa cada processo está hoje e quem o autuou.
 
-### Material de apoio
-
-O vídeo institucional **"Transição de processo — do e-CIGA para o SEI-Niterói"** demonstra, na tela,
-o preenchimento da Certidão de Migração Digital. Não é fundamento da transição: é apoio para quem
-quiser ver o passo 2 executado antes de fazê-lo. Está disponível junto desta nota.
-
 ---
 
 ## 2. Em qual situação está o seu processo
@@ -92,6 +86,12 @@ por processo, sem agrupar. É o seu comprovante de execução até a baixa no re
 
 A partir da juntada, nenhum novo ato ou encaminhamento deve ser feito no e-CIGA: a tramitação segue
 exclusivamente no SEI.
+
+### Os passos 2 e 3 em vídeo
+
+O vídeo institucional **"Transição de processo — do e-CIGA para o SEI-Niterói"** mostra na tela o
+preenchimento, a autenticação e a assinatura da Certidão de Migração Digital. Vale a conferida
+antes de preencher a sua primeira certidão.
 
 ### Documentos novos
 
