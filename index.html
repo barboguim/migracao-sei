@@ -3,18 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Migração e-CIGA → SEI — nota técnica operacional · UDU/SMU Niterói</title>
+<title>Nota técnica — Migração e-CIGA → SEI · UDU/SMU Niterói</title>
 <style>
   :root{
     --bg:#141413;
-    --surface:#1c1b1a;
-    --surface-2:#232220;
-    --text:#e8e6e1;
-    --muted:#a19d94;
-    --accent:#d97757;
-    --accent-dim:#8a4d36;
-    --border:#332f2b;
-    --ok:#7fa87f;
+    --surface:#1a1918;
+    --surface-2:#201f1d;
+    --text:#e6e4df;
+    --muted:#99958d;
+    --border:#2e2c29;
+    --rule:#262421;
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
@@ -29,29 +27,26 @@
   }
   .wrap{max-width:860px;margin:0 auto;padding:56px 32px 96px}
 
-  header{border-bottom:1px solid var(--border);padding-bottom:28px;margin-bottom:40px}
-  h1{
-    font-size:30px;line-height:1.22;margin:0 0 10px;font-weight:650;letter-spacing:-.02em;
-  }
-  h1 .arrow{color:var(--accent)}
+  header{border-bottom:1px solid var(--rule);padding-bottom:26px;margin-bottom:40px}
+  h1{font-size:28px;line-height:1.25;margin:0 0 10px;font-weight:600;letter-spacing:-.015em}
   .meta{color:var(--muted);font-size:14px;margin:0}
 
   h2{
-    font-size:13px;letter-spacing:.11em;text-transform:uppercase;color:var(--accent);
-    font-weight:650;margin:56px 0 4px;
+    font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);
+    font-weight:600;margin:52px 0 6px;
   }
-  h2 + .h2sub{font-size:23px;line-height:1.3;font-weight:620;margin:0 0 22px;letter-spacing:-.015em}
-  h3{font-size:17px;font-weight:620;margin:34px 0 10px;letter-spacing:-.01em}
+  h2 + .h2sub{font-size:21px;line-height:1.3;font-weight:600;margin:0 0 20px;letter-spacing:-.012em}
+  h3{font-size:16px;font-weight:600;margin:32px 0 10px;letter-spacing:-.005em}
   p{margin:0 0 14px}
-  strong{font-weight:650;color:#f4f2ee}
-  a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-dim)}
-  a:hover{border-bottom-color:var(--accent)}
+  strong{font-weight:600;color:#f2f0eb}
+  a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#5c5852}
+  a:hover{text-decoration-color:var(--text)}
   code{
     font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Consolas,monospace;
     font-size:.87em;background:var(--surface-2);border:1px solid var(--border);
     border-radius:4px;padding:1px 5px;color:#ddd8d0;
   }
-  hr{border:0;border-top:1px solid var(--border);margin:48px 0}
+  hr{border:0;border-top:1px solid var(--rule);margin:44px 0}
 
   ul,ol{margin:0 0 16px;padding-left:22px}
   li{margin:0 0 8px}
@@ -68,16 +63,19 @@
   td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
   .tag{
     display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;
-    border-radius:4px;padding:1px 6px;margin-right:6px;
+    border-radius:3px;padding:1px 6px;margin-right:6px;
   }
-  .tag.a{background:rgba(217,119,87,.16);color:#e9956f;border:1px solid rgba(217,119,87,.35)}
-  .tag.b{background:rgba(127,168,127,.14);color:#92b892;border:1px solid rgba(127,168,127,.32)}
-  .tag.c{background:rgba(161,157,148,.13);color:#b4b0a7;border:1px solid rgba(161,157,148,.3)}
-  .late{color:#e08c6b}
+  .tag.a{background:rgba(196,160,74,.15);color:#cdae68}
+  .tag.b{background:rgba(110,160,132,.15);color:#8bbba0}
+  .tag.c{background:rgba(128,150,180,.15);color:#9db2cc}
+  tr.row-a td:first-child{box-shadow:inset 2px 0 0 #8a7233}
+  tr.row-b td:first-child{box-shadow:inset 2px 0 0 #4a7d63}
+  tr.row-c td:first-child{box-shadow:inset 2px 0 0 #5b7292}
+  .late{color:var(--text)}
 
   .callout{
-    border-left:2px solid var(--accent);background:var(--surface);
-    padding:14px 18px;margin:0 0 20px;border-radius:0 8px 8px 0;
+    border-left:1px solid #4a4640;background:var(--surface);
+    padding:14px 18px;margin:0 0 20px;border-radius:0 6px 6px 0;
   }
   .callout p:last-child{margin-bottom:0}
 
@@ -116,12 +114,17 @@
 <div class="wrap">
 
 <header>
-  <h1>Migração e-CIGA <span class="arrow">→</span> SEI<br>nota técnica operacional</h1>
+  <h1>Nota técnica — Migração e-CIGA → SEI</h1>
   <p class="meta">Departamento de Urbanismo — UDU/SMU Niterói · 27 de novembro de 2026</p>
 </header>
 
 <h2>Seção 1</h2>
 <p class="h2sub">Objeto</p>
+
+<p>A <strong>Portaria SEXEC nº 044/2026</strong>, publicada no Diário Oficial de Niterói de
+18/11/2026 (<a href="https://diariooficial.niteroi.rj.gov.br/do/2026/11_Nov/18.pdf">consulta</a>),
+encerra a tramitação no e-CIGA e leva os processos em curso para o SEI-Niterói. Esta nota traduz
+essa mudança no que cada servidor do UDU precisa fazer, processo a processo.</p>
 
 <p>Cada servidor conduz pessoalmente a transição dos processos do e-CIGA que estão sob sua
 responsabilidade. Em 27/11/2026 há <strong>23 processos do e-CIGA em aberto</strong> no registro de
@@ -131,20 +134,12 @@ distribuição do UDU, em três situações:</p>
 <table>
   <thead><tr><th>Situação</th><th>Processos</th><th>O que exige</th></tr></thead>
   <tbody>
-    <tr><td><span class="tag a">A</span> autuados pela SMU, carga em caixa do UDU</td><td class="num">5</td><td>migrar para o SEI</td></tr>
-    <tr><td><span class="tag b">B</span> autuados por outro órgão, carga em caixa do UDU</td><td class="num">9</td><td>instruir e devolver à origem</td></tr>
-    <tr><td><span class="tag c">C</span> carga fora do UDU (outro órgão ou outro setor da SMU)</td><td class="num">9</td><td>conferência de baixa (seção 5)</td></tr>
+    <tr class="row-a"><td><span class="tag a">A</span> autuados pela SMU, carga em caixa do UDU</td><td class="num">5</td><td>migrar para o SEI</td></tr>
+    <tr class="row-b"><td><span class="tag b">B</span> autuados por outro órgão, carga em caixa do UDU</td><td class="num">9</td><td>instruir e devolver à origem</td></tr>
+    <tr class="row-c"><td><span class="tag c">C</span> carga fora do UDU (outro órgão ou outro setor da SMU)</td><td class="num">9</td><td>conferência de baixa (seção 5)</td></tr>
   </tbody>
 </table>
 </div>
-
-<h3>Fundamento</h3>
-<ul>
-  <li><strong>Portaria SEXEC nº 044/2026</strong>, publicada no Diário Oficial de Niterói de 18/11/2026 —
-    <a href="https://diariooficial.niteroi.rj.gov.br/do/2026/11_Nov/18.pdf">consulta</a>.</li>
-  <li>Registro de distribuição do UDU no Portal, conferido processo a processo no e-CIGA em
-    27/11/2026: é essa conferência que indica em que caixa cada processo está hoje e quem o autuou.</li>
-</ul>
 
 <hr>
 

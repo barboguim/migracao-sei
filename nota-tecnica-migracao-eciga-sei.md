@@ -1,10 +1,15 @@
-# Migração e-CIGA → SEI — nota técnica operacional
+# Nota técnica — Migração e-CIGA → SEI
 
 Departamento de Urbanismo (UDU/SMU Niterói) · 27 de novembro de 2026
 
 ---
 
 ## 1. Objeto
+
+A **Portaria SEXEC nº 044/2026**, publicada no Diário Oficial de Niterói de 18/11/2026
+([consulta](https://diariooficial.niteroi.rj.gov.br/do/2026/11_Nov/18.pdf)), encerra a tramitação no
+e-CIGA e leva os processos em curso para o SEI-Niterói. Esta nota traduz essa mudança no que cada
+servidor do UDU precisa fazer, processo a processo.
 
 Cada servidor conduz pessoalmente a transição dos processos do e-CIGA que estão sob sua
 responsabilidade. Em 27/11/2026 há **23 processos do e-CIGA em aberto** no registro de
@@ -15,13 +20,6 @@ distribuição do UDU, em três situações:
 | **A** — autuados pela SMU, carga em caixa do UDU | 5 | migrar para o SEI |
 | **B** — autuados por outro órgão, carga em caixa do UDU | 9 | instruir e devolver à origem |
 | **C** — carga fora do UDU (outro órgão ou outro setor da SMU) | 9 | conferência de baixa (seção 5) |
-
-### Fundamento
-
-- **Portaria SEXEC nº 044/2026**, publicada no Diário Oficial de Niterói de 18/11/2026 —
-  [consulta](https://diariooficial.niteroi.rj.gov.br/do/2026/11_Nov/18.pdf).
-- Registro de distribuição do UDU no Portal, conferido processo a processo no e-CIGA em
-  27/11/2026: é essa conferência que indica em que caixa cada processo está hoje e quem o autuou.
 
 ---
 
