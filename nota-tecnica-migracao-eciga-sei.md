@@ -49,7 +49,7 @@ responsável pelo processo.
 | 9900110483/2024 | Leandro | — | *a confirmar* | — |
 | 9900203380/2025 | Leandro | — | *a confirmar* | — |
 | 9900051540/2026 | Leandro | — | *a confirmar* | — |
-| 9900173454/2025 | chefia | — | *a confirmar* | — |
+| 9900173454/2025 | Agnis | — | *a confirmar* | — |
 
 Os cinco primeiros estão na caixa **Zoneamento (UDU/SMU)**. Os quatro acrescentados em 30/11 ainda
 não tiveram a caixa, o tipo processual e o tempo parado conferidos no e-CIGA.
@@ -198,7 +198,7 @@ Procure seu nome. A letra antes de cada número indica a seção a seguir: **A**
 
 | Servidor | Processos | Total |
 |---|---|---|
-| Agnis | A 9900195009/2025 (reg. Henrique) · B 9900020872/2026 · B 9900069186/2024 (reg. Henrique) · C 9900027121/2026 (reg. Henrique) · C 9900035041/2026 | 5 |
+| Agnis | A 9900195009/2025 (reg. Henrique) · A 9900173454/2025 · B 9900020872/2026 · B 9900069186/2024 (reg. Henrique) · C 9900027121/2026 (reg. Henrique) · C 9900035041/2026 | 6 |
 | Leandro | A 9900173072/2025 · A 9900110483/2024 · A 9900203380/2025 · A 9900051540/2026 | 4 |
 | Igor | A 9900084985/2026 · A 9900094419/2026 · C 9900179451/2025 | 3 |
 | Larissa | B 9900228662/2025 · B 9900242813/2025 · C 9900027426/2026 | 3 |
@@ -208,7 +208,6 @@ Procure seu nome. A letra antes de cada número indica a seção a seguir: **A**
 | Ana Stefany | B 9900047284/2026 | 1 |
 | Leonardo | C 9900089192/2026 | 1 |
 | Luiza | A 9900089243/2026 | 1 |
-| chefia | A 9900173454/2025 | 1 |
 
 Processos registrados em nome de estagiário são conduzidos pelo analista responsável pela matéria; a
 coluna "Registrado com" mantém o registro de origem apenas para rastreabilidade.
