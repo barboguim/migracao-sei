@@ -12,12 +12,12 @@ e-CIGA e leva os processos em curso para o SEI-Niterói. Esta nota traduz essa m
 servidor do UDU precisa fazer, processo a processo.
 
 Cada servidor conduz pessoalmente a transição dos processos do e-CIGA que estão sob sua
-responsabilidade. Restam **22 processos do e-CIGA em aberto** no registro de
+responsabilidade. Restam **26 processos do e-CIGA em aberto** no registro de
 distribuição do UDU, em três situações:
 
 | Situação | Processos | O que exige |
 |---|---|---|
-| **A** — autuados pela SMU, carga em caixa do UDU | 5 | migrar para o SEI |
+| **A** — autuados pela SMU, carga em caixa do UDU | 9 | migrar para o SEI |
 | **B** — autuados por outro órgão, carga em caixa do UDU | 9 | instruir e devolver à origem |
 | **C** — carga fora do UDU (outro órgão ou outro setor da SMU) | 8 | conferência de baixa (seção 5) |
 
@@ -36,7 +36,7 @@ Duas perguntas resolvem qualquer processo da lista.
 
 ## 3. Situação A — migrar para o SEI
 
-Cinco processos: carga em caixa do UDU e autuação pela própria SMU. A migração cabe ao servidor
+Nove processos: carga em caixa do UDU e autuação pela própria SMU. A migração cabe ao servidor
 responsável pelo processo.
 
 | Processo | Responsável | Registrado com | Tipo processual no SEI | Parado há |
@@ -46,8 +46,13 @@ responsável pelo processo.
 | 9900084985/2026 | Igor | — | Certidão de Viabilidade | 135 dias |
 | 9900094419/2026 | Igor | — | Certidão de Viabilidade | 28 dias |
 | 9900089243/2026 | Luiza | — | Legalização de Edificação Comercial Individual | 9 dias |
+| 9900110483/2024 | Leandro | — | *a confirmar* | — |
+| 9900203380/2025 | Leandro | — | *a confirmar* | — |
+| 9900051540/2026 | Leandro | — | *a confirmar* | — |
+| 9900173454/2025 | chefia | — | *a confirmar* | — |
 
-Todos os cinco estão na caixa **Zoneamento (UDU/SMU)**.
+Os cinco primeiros estão na caixa **Zoneamento (UDU/SMU)**. Os quatro acrescentados em 30/11 ainda
+não tiveram a caixa, o tipo processual e o tempo parado conferidos no e-CIGA.
 
 ### Antes de começar
 
@@ -195,15 +200,16 @@ Procure seu nome. A letra antes de cada número indica a seção a seguir: **A**
 | Servidor | Processos | Total |
 |---|---|---|
 | Agnis | A 9900195009/2025 (reg. Henrique) · B 9900020872/2026 · B 9900069186/2024 (reg. Henrique) · C 9900027121/2026 (reg. Henrique) · C 9900035041/2026 | 5 |
+| Leandro | A 9900173072/2025 · A 9900110483/2024 · A 9900203380/2025 · A 9900051540/2026 | 4 |
 | Igor | A 9900084985/2026 · A 9900094419/2026 · C 9900179451/2025 | 3 |
 | Larissa | B 9900228662/2025 · B 9900242813/2025 · C 9900027426/2026 | 3 |
 | Pedro | B 9900006819/2025 · B 9900238472/2025 · C 9900038451/2023 | 3 |
 | Vitor | C 9900028384/2026 · C 9900083547/2026 | 2 |
 | Ana Paula | B 9900036161/2026 | 1 |
 | Ana Stefany | B 9900047284/2026 | 1 |
-| Leandro | A 9900173072/2025 | 1 |
 | Leonardo | C 9900089192/2026 | 1 |
 | Luiza | A 9900089243/2026 | 1 |
+| chefia | A 9900173454/2025 | 1 |
 
 Processos registrados em nome de estagiário são conduzidos pelo analista responsável pela matéria; a
 coluna "Registrado com" mantém o registro de origem apenas para rastreabilidade.
