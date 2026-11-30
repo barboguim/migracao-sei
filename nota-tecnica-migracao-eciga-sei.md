@@ -1,6 +1,6 @@
-# Nota técnica — Migração e-CIGA → SEI
+﻿# Nota técnica — Migração e-CIGA → SEI
 
-Departamento de Urbanismo (UDU/SMU Niterói) · 27 de novembro de 2026
+Departamento de Urbanismo (UDU/SMU Niterói) · conferência de 27 de novembro de 2026, atualizada em 30 de novembro
 
 ---
 
@@ -12,14 +12,14 @@ e-CIGA e leva os processos em curso para o SEI-Niterói. Esta nota traduz essa m
 servidor do UDU precisa fazer, processo a processo.
 
 Cada servidor conduz pessoalmente a transição dos processos do e-CIGA que estão sob sua
-responsabilidade. Em 27/11/2026 há **23 processos do e-CIGA em aberto** no registro de
+responsabilidade. Restam **22 processos do e-CIGA em aberto** no registro de
 distribuição do UDU, em três situações:
 
 | Situação | Processos | O que exige |
 |---|---|---|
 | **A** — autuados pela SMU, carga em caixa do UDU | 5 | migrar para o SEI |
 | **B** — autuados por outro órgão, carga em caixa do UDU | 9 | instruir e devolver à origem |
-| **C** — carga fora do UDU (outro órgão ou outro setor da SMU) | 9 | conferência de baixa (seção 5) |
+| **C** — carga fora do UDU (outro órgão ou outro setor da SMU) | 8 | conferência de baixa (seção 5) |
 
 ---
 
@@ -152,11 +152,11 @@ encaminhe o pedido antes de abrir qualquer processo no SEI.
 
 ## 5. Situação C — carga fora do UDU: conferência de baixa
 
-Nove processos continuam abertos no registro de distribuição do UDU, mas a carga no e-CIGA está em
+Oito processos continuam abertos no registro de distribuição do UDU, mas a carga no e-CIGA está em
 outro órgão ou em outro setor da SMU. Pela consulta pública, o processo não está conosco.
 
 Essa informação vem da consulta pública do e-CIGA, que mostra o último trâmite e **não** mostra se
-restou pendência nossa. Cada um destes nove exige uma **conferência de baixa, feita pelo próprio
+restou pendência nossa. Cada um destes oito exige uma **conferência de baixa, feita pelo próprio
 servidor responsável no registro**.
 
 ### Conferência de baixa — por processo, pelo servidor responsável
@@ -177,14 +177,13 @@ servidor responsável no registro**.
 | 9900027121/2026 | Agnis | Henrique | sem setor de destino — conferir com login |
 | 9900179451/2025 | Igor | — | SMU — Topografia |
 | 9900089192/2026 | Leonardo | — | SMU — UDPE Departamento Exigência |
-| 9900004781/2026 | Milena | — | sem setor de destino — conferir com login |
 | 9900027426/2026 | Larissa | — | SMU — ASSUGA Assessoria Jurídica |
 | 9900038451/2023 | Pedro | — | SMA — Gabinete da Administração |
 | 9900028384/2026 | Vitor | — | USPF — Arquivo da Fiscalização |
 
-Os dois sem setor de destino — **9900027121/2026** (Agnis) e **9900004781/2026** (Milena) — são os
-que mais pedem a conferência interna: a consulta pública não diz para onde foram. Cabe ao servidor
-responsável abrir o processo com login e informar o resultado à chefia.
+O **9900027121/2026** (Agnis) é o que mais pede a conferência interna: a consulta pública não diz
+para onde ele foi. Cabe ao servidor responsável abrir o processo com login e informar o resultado
+à chefia.
 
 ---
 
@@ -205,7 +204,6 @@ Procure seu nome. A letra antes de cada número indica a seção a seguir: **A**
 | Leandro | A 9900173072/2025 | 1 |
 | Leonardo | C 9900089192/2026 | 1 |
 | Luiza | A 9900089243/2026 | 1 |
-| Milena | C 9900004781/2026 | 1 |
 
 Processos registrados em nome de estagiário são conduzidos pelo analista responsável pela matéria; a
 coluna "Registrado com" mantém o registro de origem apenas para rastreabilidade.
