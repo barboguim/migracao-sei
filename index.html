@@ -74,6 +74,23 @@
   .late{color:var(--text)}
   .pend{color:var(--muted);font-style:italic}
 
+  details{
+    border:1px solid var(--border);border-radius:8px;background:var(--surface);
+    margin:0 0 10px;padding:0 18px;
+  }
+  details[open]{padding-bottom:14px}
+  summary{
+    cursor:pointer;padding:12px 0;font-weight:600;font-size:15px;list-style:none;
+    display:flex;justify-content:space-between;gap:16px;align-items:baseline;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--muted);font-weight:400;font-size:17px}
+  details[open] summary::after{content:"–"}
+  summary .when{color:var(--muted);font-weight:400;font-size:13px;margin-left:auto;white-space:nowrap}
+  details p{font-size:14px;margin:0 0 10px;line-height:1.6}
+  details p:last-child{margin-bottom:0}
+  details .grp{color:var(--muted);display:block;font-size:12px;letter-spacing:.05em;text-transform:uppercase}
+
   .callout{
     border-left:1px solid #4a4640;background:var(--surface);
     padding:14px 18px;margin:0 0 20px;border-radius:0 6px 6px 0;
@@ -116,8 +133,8 @@
 
 <header>
   <h1>Nota técnica — Migração e-CIGA → SEI</h1>
-  <p class="meta">Departamento de Urbanismo — UDU/SMU Niterói · conferência de 27 de novembro de
-  2026, revista em 30 de novembro com a leitura integral das nove caixas do UDU no e-CIGA</p>
+  <p class="meta">Departamento de Urbanismo — UDU/SMU Niterói · leitura integral das nove caixas do UDU no
+  e-CIGA · 1º de dezembro de 2026</p>
 </header>
 
 <h2>Seção 1</h2>
@@ -131,19 +148,9 @@ essa mudança no que cada servidor do UDU precisa fazer, processo a processo.</p
 <p>Cada servidor conduz pessoalmente a transição dos processos do e-CIGA que estão sob sua
 responsabilidade.</p>
 
-<div class="callout">
-  <p><strong>O alcance desta nota mudou em 30/11.</strong> A versão anterior contava os processos
-  <em>abertos no registro de distribuição</em> — 25. Mas o que a Portaria encerra é a
-  <strong>tramitação</strong>, e o que obriga o UDU a agir é o processo estar <strong>na carga de uma
-  caixa nossa</strong>, tenha ele linha aberta no registro ou não. Lendo as nove caixas página por
-  página: <strong>74 processos estão hoje na carga do UDU</strong>. Só
-  <strong>11</strong> deles apareciam na contagem anterior.</p>
-  <p>Dos demais, <strong>52</strong> têm no registro apenas uma linha <code>Finalizado</code> — o
-  registro considera o trabalho encerrado e o processo nunca saiu daqui — e <strong>10</strong> não
-  têm linha nenhuma. Nenhum dos dois grupos aparecia nesta nota, e todos precisam ser tratados.</p>
-</div>
-
-<p>As três situações, agora com os números reais:</p>
+<p>As listas desta nota vêm da leitura das nove caixas do UDU no e-CIGA, página por página:
+<strong>82 processos</strong> aparecem aqui, 73 deles hoje na nossa carga. O critério é esse — estar
+na carga de uma caixa nossa —, e não ter linha aberta no registro de distribuição.</p>
 
 <div class="tablewrap">
 <table>
@@ -155,6 +162,122 @@ responsabilidade.</p>
   </tbody>
 </table>
 </div>
+
+<h3>Quem executa, e quem consta no registro</h3>
+
+<p>São duas coisas diferentes. <strong>Quem consta</strong> é quem respondeu o processo na época:
+fica no histórico e não muda. <strong>Quem executa</strong> a migração ou a devolução é o nome na
+coluna <em>A cargo de</em> das tabelas. Os dois divergem em três casos:</p>
+
+<ul>
+  <li><strong>Estagiário não migra.</strong> Esther, Luiza e Henrique respondem pelo conteúdo do que
+    produziram, mas a migração e a devolução são executadas por um analista, com acompanhamento da
+    chefia. Esses processos aparecem marcados <span class="pend">(reg. nome, estag.)</span>.</li>
+  <li><strong>Quem saiu do departamento.</strong> Luiz, Giovana, Jessica Marinho Sartori e Willian
+    não estão mais aqui. Os sete processos no nome deles foram redistribuídos, com o registro de
+    origem preservado.</li>
+  <li><strong>Sem linha no registro.</strong> Quatorze processos estão na nossa carga sem
+    responsável no registro de distribuição. Foram distribuídos entre quem tinha a menor carga —
+    Lucas, Paula Linhares, Ana Stefany, Magda e Marcia —, além do 9900173454/2025, que ficou com
+    Agnis.</li>
+</ul>
+
+<h3>Plantas, mapas e imagens: os anexos acabaram</h3>
+
+<div class="callout">
+  <p><strong>Desde 19/11 o e-CIGA não aceita mais anexo.</strong> Para juntar planta, mapa, foto ou
+  qualquer peça gráfica ao processo, use o editor:</p>
+  <p><strong>Cadastrar Documento</strong> → em <em>Espécie e Tipo</em>, escolha um
+  <strong>despacho comum</strong> → em <em>Origem do conteúdo</em>, escolha
+  <strong>Editor</strong> → na barra de ferramentas, no canto direito, use
+  <strong>Inserir/editar imagem</strong>.</p>
+  <p>Converta a planta ou o mapa para imagem (PNG ou JPG) antes de inserir. É assim que peça gráfica
+  entra no processo até o encerramento do e-CIGA.</p>
+</div>
+
+<h3>O que o e-CIGA deixa de aceitar, e quando</h3>
+
+<p>A Portaria descontinua os tipos documentais em três ondas. Abra a onda para ver a lista.</p>
+
+<details>
+  <summary>Onda 1 — remoção imediata <span class="when">desde 19/11/2026</span></summary>
+  <p><span class="grp">Documentos pessoais</span> CPF · RG · Passaporte · Carteira de Identidade ·
+  Carteira de Trabalho · Carteira Nacional de Vacinação Digital · Certificado Nacional de Vacinação
+  Covid-19 · Título de Eleitor · Comprovante de Residência · Comprovante de Situação Cadastral no
+  CPF · Certidão de Nascimento · Certidão de Casamento · Certidão de Óbito · Certidão de União
+  Estável · Certidão de Quitação Eleitoral</p>
+  <p><span class="grp">Imagens e cópias</span> Foto · Fotografia · Fotocópia</p>
+  <p><span class="grp">Comunicações eletrônicas</span> E-mail · Mensagem Eletrônica de Envio de
+  Documentos · Informe de recebimento</p>
+  <p><span class="grp">Anexos genéricos</span> Outros Anexos · Lista de Documentos Cadastrais ·
+  Relação de Recolhimento de Documentos · Recibo de Entrega de Documentos · Termo de Recebimento de
+  Documentos · Termo de Recolhimento de Documentos · Termo de Transferência de Documentos</p>
+  <p><span class="grp">Documentos cadastrais externos</span> CNPJ · Contrato Social · Estatuto
+  Social · Ato Constitutivo · Distrato Social · Registro Profissional · Certificado de Regularidade ·
+  Certidão Negativa · Certidão Negativa de Débitos · Certidão Trabalhista · Certidão de Regularidade
+  Fiscal · Regularidade Fiscal · Habilitação Jurídica · Registro Geral de Imóveis (RGI) · Certidão de
+  Registro Geral de Imóvel — RGI · Escritura Pública · Escritura de Imóvel · Escritura de Compra e
+  Venda</p>
+</details>
+
+<details>
+  <summary>Onda 2 — remoção intermediária <span class="when">a partir de 03/12/2026</span></summary>
+  <p><span class="grp">Comprovantes financeiros e bancários</span> Boleto · Cheque Bancário · Extrato
+  Bancário · Guia de Pagamento · Guia de Quitação · Guia de Depósito Judicial · Comprovante de
+  Pagamento · Comprovante de Pagamento Mensal · Comprovante de Depósito Bancário · Comprovante de
+  Pagamento de Consumo de Água · de Consumo de Energia · de Passagens · de Pessoal · Comprovante de
+  Despesa · Nota de Transferência Bancária · Vale de Recibo de Despesa</p>
+  <p><span class="grp">Guias e tributos</span> Carnê do IPTU · Guia Espelho de IPTU · Guia de
+  Pagamento de IPTU · Guia de ITBI · Guia de Pagamento de ITBI · Guia de Pagamento de Tributo · GRU ·
+  DAS · GRM</p>
+  <p><span class="grp">Apoio à contratação</span> Catálogo e Propaganda de Fornecedor · Mapa de
+  Fornecedores · Pesquisa de Mercado · Cotação de Preços · Tabela de Preços · Justificativa de
+  Escolha de Fornecedor · Justificativa de Preço · Comprovante de Inviabilidade de Competição</p>
+  <p><span class="grp">Comprovações administrativas</span> Comprovante de Presença · de Inscrição ·
+  de Matrícula · de Vínculo com a Instituição · Declaração de Vínculo com a Instituição ·
+  Comprovante de Embarque · de Rendimento · de Controle Interno de Qualidade · de Controle Externo
+  de Qualidade · de Consulta de Empenho · de Necessidade de Poda · de Denúncia · de Violação de
+  Direitos · Certificado de Conclusão de Curso</p>
+</details>
+
+<details>
+  <summary>Onda 3 — remoção final <span class="when">a partir de 19/12/2026</span></summary>
+  <p><span class="grp">Comunicações com equivalente no SEI</span> Carta de Concordância do Gestor ·
+  Carta de Intenção · Carta de Serviços ao Cidadão · Convite · Convocação de Licitação · Despacho ·
+  Encaminhamentos · Intimações · Memorando · Notificações · Ordens de Serviço · Reclamação ·
+  Requerimento de Prestação de Informações · de Prestação de Serviços · Requisição de Processo ·
+  Solicitação de Apoio em Evento Cultural · de Cadastro para Fornecedor · de Cadastro para Tomada de
+  Preços · de Compra · de Informação · de Ordem de Verificação · de Pagamento · de Ressarcimento de
+  Terceiros · de Serviço · do Objeto para Contratação</p>
+  <p><span class="grp">Minutas</span> Atas de Licitação · Atas de Registro de Preços · Contratos ·
+  Decretos · Minuta de Aditivo Contratual · de Contrato · de Decreto · de Edital · de Portaria · de
+  Projeto de Lei · de Ratificação · do Ato de Dispensa · do Ato de Inexigibilidade · do Plano de
+  Trabalho · Portarias · Resoluções · Termos Aditivos</p>
+  <p><span class="grp">Mapas, controles e formulários</span> Alvarás · Certidões emitidas pela
+  Prefeitura · Formulário de Autorização de Pagamento · de Movimentação de Bens Patrimoniais · de
+  Pedido de Coleta Especial · de Requisição de Evento · de Solicitação de Recolhimento de Bens
+  Inservíveis · de Transferência de Bens Patrimoniais · para Entrada e Saída de Material · para
+  Movimentação de Funcionários · Licenças · Mapa de Devolução · de Distribuição de Produtos · de
+  Distribuição de Utensílios · de Férias · de Localização do Requerente · de Passagens · de Tempo de
+  Serviço</p>
+  <p><span class="grp">Relatórios anexáveis em PDF</span> Autos de Infração · DFD · DOD · ETP · Nota
+  Técnica · Parecer Jurídico · Parecer Técnico · Relatório de Analítica · de
+  Assentamento/Qualificações · de Auditorias do e-Cidade · de Bens Materiais · de Contagem de
+  Estoque · de Cursos Deferidos · de Cursos Indeferidos · de Débitos · de Ficha Financeira · de Folha
+  de Pagamento · Relatório Fotográfico · de Pagamentos · de Produtividade · de Pesquisa de Opção pelo
+  Simples · Estatístico de Sepultamentos · Relatório Técnico · Termo de Referência</p>
+</details>
+
+<details>
+  <summary>Preservados até o fim <span class="when">até 31/12/2026</span></summary>
+  <p>Certidão de Migração Digital · Despacho de Devolução à Unidade de Origem.</p>
+  <p>São os dois tipos de que precisamos: o primeiro encerra a situação A, o segundo a situação B.
+  Nenhum dos dois é afetado pelas ondas.</p>
+</details>
+
+<p>Duas outras datas valem anotar: o <strong>envio de processo entre setores acaba em
+31/12/2026</strong>, e a partir de 1º/01/2027 o e-CIGA fica <strong>só para consulta e leitura</strong>,
+como repositório de histórico. Depois disso não há como devolver nem juntar nada.</p>
 
 <hr>
 
@@ -181,41 +304,41 @@ caixa sem linha no registro — fale com a chefia antes de começar.</p>
 
 <div class="tablewrap">
 <table>
-  <thead><tr><th>Processo</th><th>Responsável</th><th>Caixa no UDU</th><th>Tipo processual no SEI</th><th>Parado há</th></tr></thead>
+  <thead><tr><th>Processo</th><th>A cargo de</th><th>Caixa no UDU</th><th>Tipo processual no SEI</th><th>Parado há</th></tr></thead>
   <tbody>
     <tr><td class="num">9900173072/2025</td><td>Leandro</td><td>Zoneamento</td><td>Certidão de Zoneamento</td><td class="num late">509 dias</td></tr>
-    <tr><td class="num">9900195009/2025</td><td>Henrique</td><td>Zoneamento</td><td>Certidão de Zoneamento</td><td class="num late">453 dias</td></tr>
+    <tr><td class="num">9900195009/2025</td><td>Paula Linhares <span class="pend">(reg. Henrique, estag.)</span></td><td>Zoneamento</td><td>Certidão de Zoneamento</td><td class="num late">453 dias</td></tr>
     <tr><td class="num">9900198700/2025</td><td>Guilherme</td><td>Aguardando Requerente</td><td class="pend">a confirmar</td><td class="num late">444 dias</td></tr>
-    <tr><td class="num">9900204580/2025</td><td>Giovana</td><td>Áreas Públicas</td><td class="pend">a confirmar</td><td class="num late">444 dias</td></tr>
+    <tr><td class="num">9900204580/2025</td><td>Ana Stefany <span class="pend">(reg. Giovana)</span></td><td>Áreas Públicas</td><td class="pend">a confirmar</td><td class="num late">444 dias</td></tr>
     <tr><td class="num">9900224670/2025</td><td>Thaisa</td><td>Zoneamento</td><td class="pend">a confirmar</td><td class="num late">399 dias</td></tr>
-    <tr><td class="num">9900219809/2025</td><td><span class="pend">sem registro</span></td><td>Zoneamento</td><td class="pend">a confirmar</td><td class="num late">392 dias</td></tr>
-    <tr><td class="num">9900239675/2025</td><td>Giovana</td><td>Localização</td><td class="pend">a confirmar</td><td class="num late">367 dias</td></tr>
+    <tr><td class="num">9900219809/2025</td><td>Lucas <span class="pend">(sem registro)</span></td><td>Zoneamento</td><td class="pend">a confirmar</td><td class="num late">392 dias</td></tr>
+    <tr><td class="num">9900239675/2025</td><td>Paula Linhares <span class="pend">(reg. Giovana)</span></td><td>Localização</td><td class="pend">a confirmar</td><td class="num late">367 dias</td></tr>
     <tr><td class="num">9900209421/2025</td><td>Guilherme</td><td>Localização</td><td class="pend">a confirmar</td><td class="num late">327 dias</td></tr>
     <tr><td class="num">9900004806/2026</td><td>Igor</td><td>Zoneamento</td><td class="pend">a confirmar</td><td class="num late">318 dias</td></tr>
     <tr><td class="num">9900008190/2026</td><td>Leandro</td><td>Localização</td><td class="pend">a confirmar</td><td class="num late">311 dias</td></tr>
     <tr><td class="num">9900005711/2026</td><td>Ana Paula</td><td>Zoneamento</td><td class="pend">a confirmar</td><td class="num late">291 dias</td></tr>
     <tr><td class="num">9900023984/2026</td><td>Lucas</td><td>Localização</td><td class="pend">a confirmar</td><td class="num late">271 dias</td></tr>
-    <tr><td class="num">9900009463/2026</td><td>Luiz</td><td>Localização</td><td class="pend">a confirmar</td><td class="num late">262 dias</td></tr>
+    <tr><td class="num">9900009463/2026</td><td>Magda <span class="pend">(reg. Luiz)</span></td><td>Localização</td><td class="pend">a confirmar</td><td class="num late">262 dias</td></tr>
     <tr><td class="num">9900039730/2026</td><td>Leandro</td><td>Localização</td><td class="pend">a confirmar</td><td class="num late">236 dias</td></tr>
     <tr><td class="num">9900055094/2026</td><td>Agnis</td><td>Localização</td><td class="pend">a confirmar</td><td class="num late">202 dias</td></tr>
     <tr><td class="num">9900235208/2025</td><td>Thaisa</td><td>Zoneamento</td><td class="pend">a confirmar</td><td class="num late">202 dias</td></tr>
-    <tr><td class="num">9900051540/2026</td><td><span class="pend">sem registro</span></td><td>Zoneamento</td><td class="pend">a confirmar</td><td class="num late">196 dias</td></tr>
+    <tr><td class="num">9900051540/2026</td><td>Paula Linhares <span class="pend">(sem registro)</span></td><td>Zoneamento</td><td class="pend">a confirmar</td><td class="num late">196 dias</td></tr>
     <tr><td class="num">9900058075/2026</td><td>Leandro</td><td>Localização</td><td class="pend">a confirmar</td><td class="num late">196 dias</td></tr>
     <tr><td class="num">9900132369/2025</td><td>Larissa</td><td>Localização</td><td class="pend">a confirmar</td><td class="num late">195 dias</td></tr>
     <tr><td class="num">9900244721/2025</td><td>Leandro</td><td>Zoneamento</td><td class="pend">a confirmar</td><td class="num late">192 dias</td></tr>
     <tr><td class="num">9900064309/2026</td><td>Igor</td><td>Localização</td><td class="pend">a confirmar</td><td class="num late">185 dias</td></tr>
-    <tr><td class="num">9900069760/2026</td><td><span class="pend">sem registro</span></td><td>Localização</td><td class="pend">a confirmar</td><td class="num">173 dias</td></tr>
+    <tr><td class="num">9900069760/2026</td><td>Magda <span class="pend">(sem registro)</span></td><td>Localização</td><td class="pend">a confirmar</td><td class="num">173 dias</td></tr>
     <tr><td class="num">9900078764/2026</td><td>Larissa</td><td>Localização</td><td class="pend">a confirmar</td><td class="num">152 dias</td></tr>
     <tr><td class="num">9900083398/2026</td><td>Thaisa</td><td>Áreas Públicas</td><td class="pend">a confirmar</td><td class="num">144 dias</td></tr>
     <tr><td class="num">9900084985/2026</td><td>Igor</td><td>Zoneamento</td><td>Certidão de Viabilidade</td><td class="num">139 dias</td></tr>
     <tr><td class="num">9900086408/2026</td><td>Larissa</td><td>Localização</td><td class="pend">a confirmar</td><td class="num">137 dias</td></tr>
-    <tr><td class="num">9900207200/2025</td><td>Jéssica</td><td>Localização</td><td class="pend">a confirmar</td><td class="num">130 dias</td></tr>
+    <tr><td class="num">9900207200/2025</td><td>Paula Linhares <span class="pend">(reg. Jéssica)</span></td><td>Localização</td><td class="pend">a confirmar</td><td class="num">130 dias</td></tr>
     <tr><td class="num">9900088111/2026</td><td>Paula Linhares</td><td>Áreas Públicas</td><td class="pend">a confirmar</td><td class="num">105 dias</td></tr>
     <tr><td class="num">9900091464/2026</td><td>Pedro</td><td>Zoneamento</td><td class="pend">a confirmar</td><td class="num">76 dias</td></tr>
-    <tr><td class="num">9900110483/2024</td><td><span class="pend">sem registro</span></td><td>Zoneamento</td><td class="pend">a confirmar</td><td class="num">73 dias</td></tr>
+    <tr><td class="num">9900110483/2024</td><td>Ana Stefany <span class="pend">(sem registro)</span></td><td>Zoneamento</td><td class="pend">a confirmar</td><td class="num">73 dias</td></tr>
     <tr><td class="num">9900094419/2026</td><td>Igor</td><td>Zoneamento</td><td>Certidão de Viabilidade</td><td class="num">32 dias</td></tr>
     <tr><td class="num">9900083324/2026</td><td>Pedro</td><td>Departamento</td><td class="pend">a confirmar</td><td class="num">19 dias</td></tr>
-    <tr><td class="num">9900089243/2026</td><td>Luiza</td><td>Zoneamento</td><td>Legalização de Edificação Comercial Individual</td><td class="num">13 dias</td></tr>
+    <tr><td class="num">9900089243/2026</td><td>Magda <span class="pend">(reg. Luiza, estag.)</span></td><td>Zoneamento</td><td>Legalização de Edificação Comercial Individual</td><td class="num">13 dias</td></tr>
   </tbody>
 </table>
 </div>
@@ -229,8 +352,7 @@ levar o número à chefia.</p>
 <div class="callout">
   <p><strong>A juntada da certidão no e-CIGA é irreversível na prática.</strong> Antes de preencher a
   certidão, confira que o assunto do processo de origem corresponde ao <strong>tipo processual</strong>
-  da tabela acima — divergência é motivo para parar e levar o número à chefia — e se já existe
-  processo no SEI para este caso: se existir, trabalhe nele; se não, ele é aberto no passo 1.</p>
+  da tabela acima. Divergência é motivo para parar e levar o número à chefia.</p>
 </div>
 <p>A certidão cita dois processos — o de origem no e-CIGA e o novo no SEI —, então tenha os dois
 números à mão antes do passo 2.</p>
@@ -305,18 +427,18 @@ Neles o UDU é unidade consultada, não unidade autuadora.</p>
 
 <div class="tablewrap">
 <table>
-  <thead><tr><th>Processo</th><th>Responsável</th><th>Autuado por</th><th>Caixa no UDU</th><th>Parado há</th></tr></thead>
+  <thead><tr><th>Processo</th><th>A cargo de</th><th>Autuado por</th><th>Caixa no UDU</th><th>Parado há</th></tr></thead>
   <tbody>
-    <tr><td class="num">9900166233/2025</td><td>Esther</td><td>SEMUG — Protocolo</td><td>Zoneamento</td><td class="num late">511 dias</td></tr>
-    <tr><td class="num">9900055156/2024</td><td><span class="pend">sem registro</span></td><td>SMARHS — Setor Protocolo</td><td>Localização</td><td class="num late">461 dias</td></tr>
-    <tr><td class="num">9900055665/2024</td><td><span class="pend">sem registro</span></td><td>SEOP — Inspetoria Especializada</td><td>Localização</td><td class="num late">461 dias</td></tr>
-    <tr><td class="num">9900060999/2024</td><td><span class="pend">sem registro</span></td><td>PGM — Assessoria do Gabinete</td><td>Localização</td><td class="num late">461 dias</td></tr>
-    <tr><td class="num">9900091124/2024</td><td><span class="pend">sem registro</span></td><td>SMARHS — Diretoria Administrativa</td><td>Localização</td><td class="num late">461 dias</td></tr>
-    <tr><td class="num">9900093616/2024</td><td><span class="pend">sem registro</span></td><td>CGM</td><td>Localização</td><td class="num late">461 dias</td></tr>
-    <tr><td class="num">9900209938/2025</td><td><span class="pend">sem registro</span></td><td>CGM</td><td>Localização</td><td class="num late">431 dias</td></tr>
-    <tr><td class="num">9900203380/2025</td><td><span class="pend">sem registro</span></td><td>Adm. Regional Camboinhas/Piratininga/Itaipu</td><td>Áreas Públicas</td><td class="num late">399 dias</td></tr>
+    <tr><td class="num">9900166233/2025</td><td>Lucas <span class="pend">(reg. Esther, estag.)</span></td><td>SEMUG — Protocolo</td><td>Zoneamento</td><td class="num late">511 dias</td></tr>
+    <tr><td class="num">9900055156/2024</td><td>Paula Linhares <span class="pend">(sem registro)</span></td><td>SMARHS — Setor Protocolo</td><td>Localização</td><td class="num late">461 dias</td></tr>
+    <tr><td class="num">9900055665/2024</td><td>Ana Stefany <span class="pend">(sem registro)</span></td><td>SEOP — Inspetoria Especializada</td><td>Localização</td><td class="num late">461 dias</td></tr>
+    <tr><td class="num">9900060999/2024</td><td>Magda <span class="pend">(sem registro)</span></td><td>PGM — Assessoria do Gabinete</td><td>Localização</td><td class="num late">461 dias</td></tr>
+    <tr><td class="num">9900091124/2024</td><td>Marcia <span class="pend">(sem registro)</span></td><td>SMARHS — Diretoria Administrativa</td><td>Localização</td><td class="num late">461 dias</td></tr>
+    <tr><td class="num">9900093616/2024</td><td>Lucas <span class="pend">(sem registro)</span></td><td>CGM</td><td>Localização</td><td class="num late">461 dias</td></tr>
+    <tr><td class="num">9900209938/2025</td><td>Magda <span class="pend">(sem registro)</span></td><td>CGM</td><td>Localização</td><td class="num late">431 dias</td></tr>
+    <tr><td class="num">9900203380/2025</td><td>Marcia <span class="pend">(sem registro)</span></td><td>Adm. Regional Camboinhas/Piratininga/Itaipu</td><td>Áreas Públicas</td><td class="num late">399 dias</td></tr>
     <tr><td class="num">9900183776/2025</td><td>Larissa</td><td>CGM</td><td>Localização</td><td class="num late">378 dias</td></tr>
-    <tr><td class="num">9900199278/2025</td><td><span class="pend">sem registro</span></td><td>SEXEC — Jurídico</td><td>Áreas Públicas</td><td class="num late">315 dias</td></tr>
+    <tr><td class="num">9900199278/2025</td><td>Ana Stefany <span class="pend">(sem registro)</span></td><td>SEXEC — Jurídico</td><td>Áreas Públicas</td><td class="num late">315 dias</td></tr>
     <tr><td class="num">9900092062/2024</td><td>Leandro</td><td>PGM — Procuradoria Fiscal</td><td>Localização</td><td class="num late">308 dias</td></tr>
     <tr><td class="num">9900238869/2025</td><td>Leandro</td><td>ION — Protocolo</td><td>Zoneamento</td><td class="num late">306 dias</td></tr>
     <tr><td class="num">9900000784/2026</td><td>Larissa</td><td>CGM</td><td>Localização</td><td class="num late">300 dias</td></tr>
@@ -324,19 +446,19 @@ Neles o UDU é unidade consultada, não unidade autuadora.</p>
     <tr><td class="num">9900166250/2025</td><td>Larissa</td><td>SEMUG — Protocolo</td><td>Localização</td><td class="num late">252 dias</td></tr>
     <tr><td class="num">9900206772/2025</td><td>Leandro</td><td>PGM — PPMU Patrimônio</td><td>Localização</td><td class="num late">248 dias</td></tr>
     <tr><td class="num">9900011248/2026</td><td>Larissa</td><td>PGM — Procuradoria Fiscal</td><td>Localização</td><td class="num late">228 dias</td></tr>
-    <tr><td class="num">9900007906/2024</td><td>Willian</td><td>PGM — PPMU Patrimônio</td><td>Zoneamento</td><td class="num late">207 dias</td></tr>
+    <tr><td class="num">9900007906/2024</td><td>Marcia <span class="pend">(reg. Willian)</span></td><td>PGM — PPMU Patrimônio</td><td>Zoneamento</td><td class="num late">207 dias</td></tr>
     <tr><td class="num">9900186917/2025</td><td>Agnis</td><td>ION — Protocolo</td><td>Localização</td><td class="num late">203 dias</td></tr>
-    <tr><td class="num">9900199400/2025</td><td>Willian</td><td>SMF - CDP - DOCUMENTACAO</td><td>Localização</td><td class="num late">203 dias</td></tr>
+    <tr><td class="num">9900199400/2025</td><td>Lucas <span class="pend">(reg. Willian)</span></td><td>SMF - CDP - DOCUMENTACAO</td><td>Localização</td><td class="num late">203 dias</td></tr>
     <tr><td class="num">9900140556/2025</td><td>Leandro</td><td>CGM - CONTROLADORIA GERAL</td><td>Localização</td><td class="num late">181 dias</td></tr>
     <tr><td class="num">9900180734/2025</td><td>Thaisa</td><td>SECONSER - SSFSCSCN</td><td>Localização</td><td class="num">180 dias</td></tr>
     <tr><td class="num">9900173451/2025</td><td>Larissa</td><td>SMF — Gabinete</td><td>Localização</td><td class="num">173 dias</td></tr>
-    <tr><td class="num">9900173454/2025</td><td><span class="pend">sem registro</span></td><td>SMF — Gabinete</td><td>Localização</td><td class="num">173 dias</td></tr>
+    <tr><td class="num">9900173454/2025</td><td>Agnis <span class="pend">(sem registro)</span></td><td>SMF — Gabinete</td><td>Localização</td><td class="num">173 dias</td></tr>
     <tr><td class="num">9900242813/2025</td><td>Larissa</td><td>PGM — Procuradoria Fiscal</td><td>Localização</td><td class="num">161 dias</td></tr>
-    <tr><td class="num">9900035634/2024</td><td><span class="pend">sem registro</span></td><td>PGM — PPMU Patrimônio</td><td>Departamento</td><td class="num">146 dias</td></tr>
+    <tr><td class="num">9900035634/2024</td><td>Marcia <span class="pend">(sem registro)</span></td><td>PGM — PPMU Patrimônio</td><td>Departamento</td><td class="num">146 dias</td></tr>
     <tr><td class="num">9900240560/2025</td><td>Larissa</td><td>ION — Protocolo</td><td>Áreas Públicas</td><td class="num">144 dias</td></tr>
     <tr><td class="num">9900084287/2026</td><td>Vitor</td><td>PGM — PPMU Patrimônio</td><td>Localização</td><td class="num">140 dias</td></tr>
     <tr><td class="num">9900020872/2026</td><td>Agnis</td><td>CGM</td><td>Logradouro</td><td class="num">136 dias</td></tr>
-    <tr><td class="num">9900051638/2023</td><td>Jessica Marinho Sartori</td><td>PGM — PPMU Patrimônio</td><td>Localização</td><td class="num">133 dias</td></tr>
+    <tr><td class="num">9900051638/2023</td><td>Lucas <span class="pend">(reg. Jessica M. Sartori)</span></td><td>PGM — PPMU Patrimônio</td><td>Localização</td><td class="num">133 dias</td></tr>
     <tr><td class="num">9900069211/2026</td><td>Leandro</td><td>PGM - NUCLEO DE APOIO ADM</td><td>Localização</td><td class="num">105 dias</td></tr>
     <tr><td class="num">9900094075/2026</td><td>Ana Paula</td><td>PGM — Procuradoria Fiscal</td><td>Localização</td><td class="num">97 dias</td></tr>
     <tr><td class="num">9900228662/2025</td><td>Larissa</td><td>PGM — Procuradoria Fiscal</td><td>Localização</td><td class="num">96 dias</td></tr>
@@ -421,10 +543,6 @@ ele não está em nenhuma caixa do UDU.</p>
 </table>
 </div>
 
-<p>O <strong>9900027121/2026</strong> (Agnis) é o que mais pede a conferência interna: a consulta
-pública não diz para onde ele foi. Cabe ao servidor responsável abrir o processo com login e
-informar o resultado à chefia.</p>
-
 <hr>
 
 <h2>Seção 6</h2>
@@ -440,40 +558,35 @@ origem · <span class="tag c">C</span> conferência de baixa.</p>
   <tbody>
     <tr><td>Larissa</td><td><span class="tag a">A</span>9900132369/2025 · <span class="tag a">A</span>9900078764/2026 · <span class="tag a">A</span>9900086408/2026 · <span class="tag b">B</span>9900183776/2025 · <span class="tag b">B</span>9900000784/2026 · <span class="tag b">B</span>9900117456/2025 · <span class="tag b">B</span>9900166250/2025 · <span class="tag b">B</span>9900011248/2026 · <span class="tag b">B</span>9900173451/2025 · <span class="tag b">B</span>9900242813/2025 · <span class="tag b">B</span>9900240560/2025 · <span class="tag b">B</span>9900228662/2025 · <span class="tag c">C</span>9900027426/2026</td><td class="num">13</td></tr>
     <tr><td>Leandro</td><td><span class="tag a">A</span>9900173072/2025 · <span class="tag a">A</span>9900008190/2026 · <span class="tag a">A</span>9900039730/2026 · <span class="tag a">A</span>9900058075/2026 · <span class="tag a">A</span>9900244721/2025 · <span class="tag b">B</span>9900092062/2024 · <span class="tag b">B</span>9900238869/2025 · <span class="tag b">B</span>9900206772/2025 · <span class="tag b">B</span>9900140556/2025 · <span class="tag b">B</span>9900069211/2026 · <span class="tag b">B</span>9900245016/2025 · <span class="tag b">B</span>9900200069/2025 · <span class="tag b">B</span>9900057411/2026</td><td class="num">13</td></tr>
-    <tr><td>Agnis</td><td><span class="tag a">A</span>9900055094/2026 · <span class="tag b">B</span>9900186917/2025 · <span class="tag b">B</span>9900020872/2026 · <span class="tag b">B</span>9900225556/2025 · <span class="tag c">C</span>9900035041/2026 · <span class="tag c">C</span>9900027121/2026</td><td class="num">6</td></tr>
+    <tr><td>Agnis</td><td><span class="tag a">A</span>9900055094/2026 · <span class="tag b">B</span>9900186917/2025 · <span class="tag b">B</span>9900020872/2026 · <span class="tag b">B</span>9900225556/2025 · <span class="tag b">B</span>9900173454/2025 · <span class="tag c">C</span>9900035041/2026 · <span class="tag c">C</span>9900027121/2026</td><td class="num">7</td></tr>
+    <tr><td>Lucas</td><td><span class="tag a">A</span>9900023984/2026 · <span class="tag a">A</span>9900219809/2025 · <span class="tag b">B</span>9900166233/2025 · <span class="tag b">B</span>9900093616/2024 · <span class="tag b">B</span>9900199400/2025 · <span class="tag b">B</span>9900051638/2023</td><td class="num">6</td></tr>
+    <tr><td>Paula Linhares</td><td><span class="tag a">A</span>9900088111/2026 · <span class="tag a">A</span>9900195009/2025 · <span class="tag a">A</span>9900239675/2025 · <span class="tag a">A</span>9900051540/2026 · <span class="tag a">A</span>9900207200/2025 · <span class="tag b">B</span>9900055156/2024</td><td class="num">6</td></tr>
+    <tr><td>Ana Stefany</td><td><span class="tag a">A</span>9900204580/2025 · <span class="tag a">A</span>9900110483/2024 · <span class="tag b">B</span>9900055665/2024 · <span class="tag b">B</span>9900199278/2025 · <span class="tag c">C</span>9900047284/2026</td><td class="num">5</td></tr>
+    <tr><td>Magda</td><td><span class="tag a">A</span>9900009463/2026 · <span class="tag a">A</span>9900069760/2026 · <span class="tag a">A</span>9900089243/2026 · <span class="tag b">B</span>9900060999/2024 · <span class="tag b">B</span>9900209938/2025</td><td class="num">5</td></tr>
     <tr><td>Igor</td><td><span class="tag a">A</span>9900004806/2026 · <span class="tag a">A</span>9900064309/2026 · <span class="tag a">A</span>9900084985/2026 · <span class="tag a">A</span>9900094419/2026 · <span class="tag c">C</span>9900179451/2025</td><td class="num">5</td></tr>
     <tr><td>Pedro</td><td><span class="tag a">A</span>9900091464/2026 · <span class="tag a">A</span>9900083324/2026 · <span class="tag b">B</span>9900238472/2025 · <span class="tag b">B</span>9900006819/2025 · <span class="tag c">C</span>9900038451/2023</td><td class="num">5</td></tr>
+    <tr><td>Marcia</td><td><span class="tag b">B</span>9900091124/2024 · <span class="tag b">B</span>9900203380/2025 · <span class="tag b">B</span>9900007906/2024 · <span class="tag b">B</span>9900035634/2024</td><td class="num">4</td></tr>
     <tr><td>Thaisa</td><td><span class="tag a">A</span>9900224670/2025 · <span class="tag a">A</span>9900235208/2025 · <span class="tag a">A</span>9900083398/2026 · <span class="tag b">B</span>9900180734/2025</td><td class="num">4</td></tr>
     <tr><td>Ana Paula</td><td><span class="tag a">A</span>9900005711/2026 · <span class="tag b">B</span>9900094075/2026 · <span class="tag b">B</span>9900036161/2026</td><td class="num">3</td></tr>
     <tr><td>Vitor</td><td><span class="tag b">B</span>9900084287/2026 · <span class="tag c">C</span>9900083547/2026 · <span class="tag c">C</span>9900028384/2026</td><td class="num">3</td></tr>
-    <tr><td>Giovana</td><td><span class="tag a">A</span>9900204580/2025 · <span class="tag a">A</span>9900239675/2025</td><td class="num">2</td></tr>
     <tr><td>Guilherme</td><td><span class="tag a">A</span>9900198700/2025 · <span class="tag a">A</span>9900209421/2025</td><td class="num">2</td></tr>
-    <tr><td>Willian</td><td><span class="tag b">B</span>9900007906/2024 · <span class="tag b">B</span>9900199400/2025</td><td class="num">2</td></tr>
-    <tr><td>Ana Stefany</td><td><span class="tag c">C</span>9900047284/2026</td><td class="num">1</td></tr>
-    <tr><td>Esther</td><td><span class="tag b">B</span>9900166233/2025</td><td class="num">1</td></tr>
-    <tr><td>Henrique</td><td><span class="tag a">A</span>9900195009/2025</td><td class="num">1</td></tr>
-    <tr><td>Jessica Marinho Sartori</td><td><span class="tag b">B</span>9900051638/2023</td><td class="num">1</td></tr>
-    <tr><td>Jéssica</td><td><span class="tag a">A</span>9900207200/2025</td><td class="num">1</td></tr>
     <tr><td>Leonardo</td><td><span class="tag c">C</span>9900089192/2026</td><td class="num">1</td></tr>
-    <tr><td>Lucas</td><td><span class="tag a">A</span>9900023984/2026</td><td class="num">1</td></tr>
-    <tr><td>Luiz</td><td><span class="tag a">A</span>9900009463/2026</td><td class="num">1</td></tr>
-    <tr><td>Luiza</td><td><span class="tag a">A</span>9900089243/2026</td><td class="num">1</td></tr>
-    <tr><td>Paula Linhares</td><td><span class="tag a">A</span>9900088111/2026</td><td class="num">1</td></tr>
-    <tr><td>(sem responsável no registro)</td><td><span class="tag a">A</span>9900219809/2025 · <span class="tag a">A</span>9900051540/2026 · <span class="tag a">A</span>9900069760/2026 · <span class="tag a">A</span>9900110483/2024 · <span class="tag b">B</span>9900055156/2024 · <span class="tag b">B</span>9900055665/2024 · <span class="tag b">B</span>9900060999/2024 · <span class="tag b">B</span>9900091124/2024 · <span class="tag b">B</span>9900093616/2024 · <span class="tag b">B</span>9900209938/2025 · <span class="tag b">B</span>9900203380/2025 · <span class="tag b">B</span>9900199278/2025 · <span class="tag b">B</span>9900173454/2025 · <span class="tag b">B</span>9900035634/2024</td><td class="num">14</td></tr>
   </tbody>
 </table>
 </div>
 
-<p>Processos registrados em nome de estagiário são conduzidos pelo analista responsável pela matéria;
-a coluna “Registrado com” das seções 3 a 5 mantém o registro de origem apenas para
-rastreabilidade.</p>
+<p>Esta lista é de <strong>execução</strong>, não de autoria: o nome aqui é de quem migra ou devolve
+o processo, não necessariamente de quem o respondeu. Nas tabelas das seções 3 a 5, a marca
+<span class="pend">(reg. nome)</span> ao lado do responsável preserva quem consta no registro —
+estagiário ou servidor que já saiu. Nenhum processo ficou sem nome: os catorze sem linha no
+registro foram distribuídos aqui.</p>
 
-<p>Esta lista agora vem das caixas do e-CIGA, não do registro de distribuição, então nenhum processo
-na nossa carga fica de fora. Onde o responsável aparece como <strong>(sem responsável no
-registro)</strong>, o processo está na nossa caixa sem linha no registro: a chefia vai distribuí-lo.
-Alguns nomes são de quem registrou o processo na época e já não está no departamento — esses também
-voltam para a chefia redistribuir. Se você tem um processo do e-CIGA em aberto que não aparece aqui,
-avise mesmo assim.</p>
+<p>Os três processos de estagiário — 9900166233/2025 (Esther), 9900195009/2025 (Henrique) e
+9900089243/2026 (Luiza) — são executados por analista e acompanhados pela chefia, que confere a
+certidão ou a manifestação antes do ato final. O estagiário responde pelo conteúdo que produziu;
+não executa a transição.</p>
+
+<p>Se você tem um processo do e-CIGA em aberto que não aparece aqui, avise mesmo assim.</p>
 
 <hr>
 
@@ -494,7 +607,7 @@ avise mesmo assim.</p>
     esconder uma manifestação nossa ainda devida.</li>
   <li><strong>Devolva mesmo sem análise concluída na situação B</strong>, e faça a devolução pelo
     procedimento da seção 4: manifestação lavrada no e-CIGA dizendo o que falta, devolução ao setor
-    indicado na coluna “Devolver para” e registro da data na observação do nosso sistema. Devolver
+    indicado pelo histórico do processo e registro da data na observação do nosso sistema. Devolver
     sem manifestação ou por outro caminho obriga o processo a voltar, e é o mesmo que não
     devolver.</li>
   <li><strong>Nenhuma migração por dúvida.</strong> Em caso de dúvida sobre qual situação se aplica,
