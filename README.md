@@ -1,17 +1,20 @@
 # migracao-sei
 
 Nota técnica operacional sobre a transição dos processos do e-CIGA para o SEI-Niterói, no
-Departamento de Urbanismo (UDU/SMU Niterói). Base: Portaria SEXEC nº 044/2026 e a conferência
-processo a processo do registro de distribuição do UDU em 27/11/2026.
+Departamento de Urbanismo (UDU/SMU Niterói). Base: Portaria SEXEC nº 044/2026 e a leitura integral
+das nove caixas do UDU no e-CIGA, página por página — 82 processos.
 
 **Nota publicada:** https://barboguim.github.io/migracao-sei/
 
 | Arquivo | O que é |
 |---|---|
-| `index.html` | a nota, com o vídeo institucional embutido no player |
-| `nota-tecnica.html` | mesmo conteúdo do `index.html`, para download direto |
-| `nota-tecnica-migracao-eciga-sei.md` | o texto em Markdown, para gerar outras versões |
+| `index.html` | a nota, fonte única do conteúdo |
+| `nota-tecnica.html` | cópia do `index.html`, para download direto |
+| `nota-tecnica-migracao-eciga-sei.md` | o texto em Markdown, **gerado** a partir do HTML |
 | `video-migracao-eciga-sei.mp4` | vídeo institucional "Transição de processo — do e-CIGA para o SEI-Niterói" |
 
-Os dados de distribuição (responsável, caixa atual, órgão autuador, tempo parado) refletem a
-conferência de 27/11/2026 e envelhecem à medida que os processos são tratados.
+O Markdown não é editado à mão: ele sai do `index.html` por conversão, para os dois não divergirem.
+Toda alteração de conteúdo é feita no HTML, e o `.md` é regerado em seguida.
+
+Os dados de carga (responsável, caixa atual, órgão autuador, tempo parado) refletem a leitura de
+30/11/2026 e envelhecem à medida que os processos são tratados.
