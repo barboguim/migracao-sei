@@ -10,12 +10,12 @@ A **Portaria SEXEC nº 044/2026**, publicada no Diário Oficial de Niterói de 1
 
 Cada servidor conduz pessoalmente a transição dos processos do e-CIGA que estão sob sua responsabilidade.
 
-As listas desta nota vêm da leitura das nove caixas do UDU no e-CIGA, página por página: **82 processos** aparecem aqui, 73 deles hoje na nossa carga. O critério é esse — estar na carga de uma caixa nossa —, e não ter linha aberta no registro de distribuição.
+As listas desta nota vêm da leitura das nove caixas do UDU no e-CIGA, página por página: **83 processos** aparecem aqui, 74 deles hoje na nossa carga. O critério é esse — estar na carga de uma caixa nossa —, e não ter linha aberta no registro de distribuição.
 
 | Situação | Processos | O que exige |
 |---|---|---|
 | **A** autuados pela SMU, carga em caixa do UDU | 33 | migrar para o SEI |
-| **B** autuados por outro órgão, carga em caixa do UDU | 40 | instruir e devolver à origem |
+| **B** autuados por outro órgão, carga em caixa do UDU | 41 | instruir e devolver à origem |
 | **C** carga fora do UDU (outro órgão ou outro setor da SMU) | 9 | conferência de baixa (seção 5) |
 
 ### Quem executa, e quem consta no registro
@@ -173,7 +173,7 @@ Os documentos necessários à continuidade da instrução entram no processo do 
 
 ## Seção 4 · Situação B — Instruir e devolver ao órgão de origem
 
-**40 processos** estão na carga do UDU mas foram autuados por outro órgão — PGM, Procuradoria Fiscal, CGM, SMARHS, SEOP, SEXEC, SEMUG, SECONSER, ION, SMF e a Administração Regional. Neles o UDU é unidade consultada, não unidade autuadora.
+**41 processos** estão na carga do UDU mas foram autuados por outro órgão — PGM, Procuradoria Fiscal, CGM, SMARHS, SEOP, SEXEC, SEMUG, SECONSER, ION, SMF e a Administração Regional. Neles o UDU é unidade consultada, não unidade autuadora.
 
 **Não abra processo no SEI para estes.** Conclua a análise, produza a manifestação e devolva o processo pelo mesmo caminho por onde ele chegou. A certidão de migração cabe a quem autuou, porque é a unidade autuadora que decide sobre as peças históricas e responde pela continuidade da instrução.
 
@@ -183,6 +183,7 @@ Os documentos necessários à continuidade da instrução entram no processo do 
 | 9900055156/2024 | Paula Linhares *(sem registro)* | SMARHS — Setor Protocolo | Localização | 461 dias |
 | 9900055665/2024 | Ana Stefany *(sem registro)* | SEOP — Inspetoria Especializada | Localização | 461 dias |
 | 9900060999/2024 | Magda *(sem registro)* | PGM — Assessoria do Gabinete | Localização | 461 dias |
+| 9900069186/2024 | Leandro | SMARHS — Setor Protocolo | Localização | 461 dias |
 | 9900091124/2024 | Marcia *(sem registro)* | SMARHS — Diretoria Administrativa | Localização | 461 dias |
 | 9900093616/2024 | Lucas *(sem registro)* | CGM | Localização | 461 dias |
 | 9900209938/2025 | Magda *(sem registro)* | CGM | Localização | 431 dias |
@@ -228,7 +229,7 @@ Os documentos necessários à continuidade da instrução entram no processo do 
 
 **Se não for possível concluir a análise, devolva assim mesmo.** Falta de documento, exigência não cumprida, matéria fora da competência do UDU, pedido que depende de outro setor — em qualquer desses casos lavre a manifestação dizendo o que falta ou por que o UDU não pode responder, e devolva. O processo não pode ficar parado aqui esperando: a unidade autuadora precisa dele para migrar ao SEI.
 
-**9 destes esperam há mais de um ano**, e o mais antigo há 511 dias (9900166233/2025). São os primeiros a tratar.
+**10 destes esperam há mais de um ano**, e o mais antigo há 511 dias (9900166233/2025). São os primeiros a tratar.
 
 Se o órgão autuador pedir que o UDU faça a migração, isso é decisão da chefia, não do servidor: encaminhe o pedido antes de abrir qualquer processo no SEI.
 
@@ -268,8 +269,8 @@ Procure seu nome. A letra antes de cada número indica a seção a seguir: **A**
 
 | Servidor | Processos | Total |
 |---|---|---|
+| Leandro | **A** 9900173072/2025 · **A** 9900008190/2026 · **A** 9900039730/2026 · **A** 9900058075/2026 · **A** 9900244721/2025 · **B** 9900069186/2024 · **B** 9900092062/2024 · **B** 9900238869/2025 · **B** 9900206772/2025 · **B** 9900140556/2025 · **B** 9900069211/2026 · **B** 9900245016/2025 · **B** 9900200069/2025 · **B** 9900057411/2026 | 14 |
 | Larissa | **A** 9900132369/2025 · **A** 9900078764/2026 · **A** 9900086408/2026 · **B** 9900183776/2025 · **B** 9900000784/2026 · **B** 9900117456/2025 · **B** 9900166250/2025 · **B** 9900011248/2026 · **B** 9900173451/2025 · **B** 9900242813/2025 · **B** 9900240560/2025 · **B** 9900228662/2025 · **C** 9900027426/2026 | 13 |
-| Leandro | **A** 9900173072/2025 · **A** 9900008190/2026 · **A** 9900039730/2026 · **A** 9900058075/2026 · **A** 9900244721/2025 · **B** 9900092062/2024 · **B** 9900238869/2025 · **B** 9900206772/2025 · **B** 9900140556/2025 · **B** 9900069211/2026 · **B** 9900245016/2025 · **B** 9900200069/2025 · **B** 9900057411/2026 | 13 |
 | Agnis | **A** 9900055094/2026 · **B** 9900186917/2025 · **B** 9900020872/2026 · **B** 9900225556/2025 · **B** 9900173454/2025 · **C** 9900035041/2026 · **C** 9900027121/2026 | 7 |
 | Lucas | **A** 9900023984/2026 · **A** 9900219809/2025 · **B** 9900166233/2025 · **B** 9900093616/2024 · **B** 9900199400/2025 · **B** 9900051638/2023 | 6 |
 | Paula Linhares | **A** 9900088111/2026 · **A** 9900195009/2025 · **A** 9900239675/2025 · **A** 9900051540/2026 · **A** 9900207200/2025 · **B** 9900055156/2024 | 6 |
@@ -294,7 +295,7 @@ Se você tem um processo do e-CIGA em aberto que não aparece aqui, avise mesmo 
 
 ## Seção 7 — Recomendações
 
-1. **Prioridade por tempo parado.** 16 processos estão na nossa carga há **mais de um ano** — 7 na situação A e 9 na B. Os mais antigos são 9900173072/2025 (509 dias) e 9900166233/2025 (511 dias). Comece por eles.
+1. **Prioridade por tempo parado.** 17 processos estão na nossa carga há **mais de um ano** — 7 na situação A e 10 na B. Os mais antigos são 9900173072/2025 (509 dias) e 9900166233/2025 (511 dias). Comece por eles.
 2. **Metade do que está na nossa carga é invisível ao registro.** 52 dos processos listados aqui têm no registro apenas uma linha `Finalizado` e 10 não têm linha nenhuma. Ao tratar um desses, registre a conclusão no nosso sistema: sem isso o processo continua a não existir para os indicadores do departamento.
 3. **Conferência de baixa da situação C até sexta, 04/12/2026.** Sem ela o registro de distribuição continua a mostrar como pendentes processos que podem estar arquivados — ou a esconder uma manifestação nossa ainda devida.
 4. **Devolva mesmo sem análise concluída na situação B**, e faça a devolução pelo procedimento da seção 4: manifestação lavrada no e-CIGA dizendo o que falta, devolução ao setor indicado pelo histórico do processo e registro da data na observação do nosso sistema. Devolver sem manifestação ou por outro caminho obriga o processo a voltar, e é o mesmo que não devolver.
