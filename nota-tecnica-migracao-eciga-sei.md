@@ -4,7 +4,7 @@
 
 ---
 
-## Atualização — Situação em 14/12/2026
+## Atualização · 14/12/2026 — O que falta fazer, por servidor
 
 Dos 83 processos desta nota, **35 ainda estão no UDU**, **24 saíram, mas precisam de conferência**, e 24 já foram para outros órgãos ou tiveram baixa. Procure seu nome:
 
@@ -25,14 +25,14 @@ Dos 83 processos desta nota, **35 ainda estão no UDU**, **24 saíram, mas preci
 | Thaisa | 9900224670/2025<br>9900083398/2026 | – | 9900235208/2025 |
 | Vitor | – | – | 9900084287/2026 |
 
-- **Migrar** e **Devolver**: ainda na nossa caixa, do mais antigo ao mais recente. Siga as seções 3 e 4.
+- **Migrar** e **Devolver**: ainda na nossa caixa, do mais antigo ao mais recente. Veja como migrar e como devolver.
 - **Conferir**: já saiu da nossa caixa. Confirme que a migração, a devolução ou a baixa foi concluída e atualize o registro.
 
 **Prazos:** Despacho e Parecer Técnico só até 18/12; envio entre setores, até 31/12.
 
-As seções seguintes foram mantidas como publicadas, com os dados de 30/11. Onde houver diferença, inclusive de responsável, vale esta atualização.
+**Nota original, de 1º/12/2026**
 
----
+Daqui em diante, o texto está como foi publicado. As instruções continuam valendo; as listas são de 30/11. Para saber o que falta hoje e com quem está, use a atualização de 14/12.
 
 ## Seção 1 — Objeto
 
@@ -295,7 +295,7 @@ Essa informação vem da consulta pública do e-CIGA, que mostra o último trâm
 
 ## Seção 6 — Sua lista
 
-Lista de 30/11, mantida como publicada. O que ainda está no UDU em 14/12 está na Atualização, no início da nota.
+Lista de 30/11, mantida como publicada. A lista atual está na atualização de 14/12.
 
 Procure seu nome. A letra antes de cada número indica a seção a seguir: **A** migrar para o SEI · **B** instruir e devolver à origem · **C** conferência de baixa.
 

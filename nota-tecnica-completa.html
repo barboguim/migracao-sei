@@ -126,9 +126,37 @@
     body{font-size:10.5pt;line-height:1.5}
     table{font-size:9pt}
   }
+  html{scroll-padding-top:64px}
+  .nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--border)}
+  .nav div{max-width:1040px;margin:0 auto;padding:0 20px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+  .nav div::-webkit-scrollbar{display:none}
+  .nav a{flex:none;padding:13px 10px 11px;font-size:13.5px;color:var(--muted);text-decoration:none;border-bottom:2px solid transparent}
+  .nav a:hover{color:var(--text)}
+  .nav a.on{color:var(--text);border-bottom-color:#cdae68}
+  .nav a.new{color:#cdae68;font-weight:600}
+  .nav .tag{margin-right:5px}
+  .update{border:1px solid #6b5a2c;border-top:3px solid #cdae68;border-radius:8px;padding:24px 26px 12px;margin:0 0 56px}
+  .update h2{margin-top:0;color:#cdae68}
+  .orig{border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:20px 0;margin:0 0 44px}
+  .orig p{margin:0;color:var(--muted);font-size:14.5px}
+  .orig p:first-child{font-size:21px;font-weight:600;color:var(--text);margin-bottom:4px}
+  .orig p:first-child strong{color:inherit}
+  @media(max-width:600px){.wrap{padding:32px 16px 72px}.update{padding:18px 14px 8px}}
+  @media print{.nav{display:none}}
 </style>
 </head>
 <body>
+<nav class="nav" aria-label="Seções"><div>
+  <a href="#atualizacao" class="new">Atualização 14/12</a>
+  <a href="#objeto">Regras e prazos</a>
+  <a href="#situacao">Qual é o seu caso</a>
+  <a href="#migrar"><span class="tag a">A</span>Migrar</a>
+  <a href="#devolver"><span class="tag b">B</span>Devolver</a>
+  <a href="#baixa"><span class="tag c">C</span>Baixa</a>
+  <a href="#lista">Lista de 30/11</a>
+  <a href="#recomendacoes">Recomendações</a>
+</div></nav>
+
 <div class="wrap">
 
 <header>
@@ -137,15 +165,16 @@
   e-CIGA · 1º de dezembro de 2026 · atualizada em 14 de dezembro de 2026</p>
 </header>
 
-<h2>Atualização</h2>
-<p class="h2sub">Situação em 14/12/2026</p>
+<section class="update" id="atualizacao">
+<h2>Atualização · 14/12/2026</h2>
+<p class="h2sub">O que falta fazer, por servidor</p>
 
 <p>Dos 83 processos desta nota, <strong>35 ainda estão no UDU</strong>, <strong>24 saíram, mas precisam de
 conferência</strong>, e 24 já foram para outros órgãos ou tiveram baixa. Procure seu nome:</p>
 
 <div class="tablewrap">
 <table>
-  <thead><tr><th>Servidor</th><th><span class="tag a">A</span> Migrar (15)</th><th><span class="tag b">B</span> Devolver (20)</th><th>Conferir (24)</th></tr></thead>
+  <thead><tr><th>Servidor</th><th><span class="tag a">A</span> <a href="#migrar">Migrar</a> (15)</th><th><span class="tag b">B</span> <a href="#devolver">Devolver</a> (20)</th><th>Conferir (24)</th></tr></thead>
   <tbody>
     <tr><td>Agnis</td><td class="num">–</td><td class="num">9900020872/2026</td><td class="num">9900027121/2026<br>9900055094/2026</td></tr>
     <tr><td>Ana Paula</td><td class="num">–</td><td class="num">9900094075/2026</td><td class="num">9900005711/2026</td></tr>
@@ -167,19 +196,23 @@ conferência</strong>, e 24 já foram para outros órgãos ou tiveram baixa. Pro
 
 <ul>
   <li><strong>Migrar</strong> e <strong>Devolver</strong>: ainda na nossa caixa, do mais antigo ao mais recente.
-    Siga as seções 3 e 4.</li>
+    Veja
+    <a href="#migrar">como migrar</a> e <a href="#devolver">como devolver</a>.</li>
   <li><strong>Conferir</strong>: já saiu da nossa caixa. Confirme que a migração, a devolução ou a baixa foi
     concluída e atualize o registro.</li>
 </ul>
 
 <p><strong>Prazos:</strong> Despacho e Parecer Técnico só até 18/12; envio entre setores, até 31/12.</p>
 
-<p class="pend">As seções seguintes foram mantidas como publicadas, com os dados de 30/11.
-Onde houver diferença, inclusive de responsável, vale esta atualização.</p>
+</section>
 
-<hr>
+<div class="orig">
+  <p><strong>Nota original, de 1º/12/2026</strong></p>
+  <p>Daqui em diante, o texto está como foi publicado. As instruções continuam valendo; as listas são de 30/11.
+  Para saber o que falta hoje e com quem está, use a <a href="#atualizacao">atualização de 14/12</a>.</p>
+</div>
 
-<h2>Seção 1</h2>
+<h2 id="objeto">Seção 1</h2>
 <p class="h2sub">Objeto</p>
 
 <p>A <strong>Portaria SEXEC nº 044/2026</strong>, publicada no Diário Oficial de Niterói de
@@ -323,7 +356,7 @@ como repositório de histórico. Depois disso não há como devolver nem juntar 
 
 <hr>
 
-<h2>Seção 2</h2>
+<h2 id="situacao">Seção 2</h2>
 <p class="h2sub">Em qual situação está o seu processo</p>
 
 <p>Duas perguntas resolvem qualquer processo da lista.</p>
@@ -336,7 +369,7 @@ como repositório de histórico. Depois disso não há como devolver nem juntar 
 
 <hr>
 
-<h2>Seção 3 · Situação A</h2>
+<h2 id="migrar">Seção 3 · Situação A</h2>
 <p class="h2sub">Migrar para o SEI</p>
 
 <p><strong>33 processos</strong>: carga em caixa do UDU e autuação pela própria SMU. A migração
@@ -453,7 +486,7 @@ a opção “versão para impressão”, que gera QR Code.</p>
 
 <hr>
 
-<h2>Seção 4 · Situação B</h2>
+<h2 id="devolver">Seção 4 · Situação B</h2>
 <p class="h2sub">Instruir e devolver ao órgão de origem</p>
 
 <p><strong>41 processos</strong> estão na carga do UDU mas foram autuados por outro órgão — PGM,
@@ -539,7 +572,7 @@ encaminhe o pedido antes de abrir qualquer processo no SEI.</p>
 
 <hr>
 
-<h2>Seção 5 · Situação C</h2>
+<h2 id="baixa">Seção 5 · Situação C</h2>
 <p class="h2sub">Carga fora do UDU: conferência de baixa</p>
 
 <p>9 processos continuam abertos no registro de distribuição do UDU, mas a carga no e-CIGA
@@ -588,10 +621,10 @@ ele não está em nenhuma caixa do UDU.</p>
 
 <hr>
 
-<h2>Seção 6</h2>
+<h2 id="lista">Seção 6</h2>
 <p class="h2sub">Sua lista</p>
 
-<p class="pend">Lista de 30/11, mantida como publicada. O que ainda está no UDU em 14/12 está na Atualização, no início da nota.</p>
+<p class="pend">Lista de 30/11, mantida como publicada. A lista atual está na <a href="#atualizacao">atualização de 14/12</a>.</p>
 
 <p>Procure seu nome. A letra antes de cada número indica a seção a seguir:
 <span class="tag a">A</span> migrar para o SEI · <span class="tag b">B</span> instruir e devolver à
@@ -635,7 +668,7 @@ não executa a transição.</p>
 
 <hr>
 
-<h2>Seção 7</h2>
+<h2 id="recomendacoes">Seção 7</h2>
 <p class="h2sub">Recomendações</p>
 
 <ol>
@@ -673,6 +706,23 @@ não executa a transição.</p>
 </footer>
 
 </div>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.nav a'));
+  var heads=links.map(function(a){return document.getElementById(a.hash.slice(1))});
+  var bar=document.querySelector('.nav div'),cur=-1;
+  function mark(){
+    var n=0;
+    heads.forEach(function(h,i){if(h.getBoundingClientRect().top<120)n=i});
+    if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)n=links.length-1;
+    if(n===cur)return;
+    cur=n;
+    links.forEach(function(a,i){a.classList.toggle('on',i===n)});
+    bar.scrollLeft=links[n].offsetLeft-bar.offsetLeft-40;
+  }
+  addEventListener('scroll',mark,{passive:true});mark();
+})();
+</script>
 </body>
 </html>
 

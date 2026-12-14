@@ -67,7 +67,8 @@ def inline(node):
             out.append("<br>")
         elif kid.tag == "a":
             href = kid.attrs.get("href", "")
-            out.append("[%s](%s)" % (inline(kid).strip(), href))
+            txt = inline(kid).strip()
+            out.append(txt if href.startswith("#") else "[%s](%s)" % (txt, href))
         elif kid.tag in INLINE_OPEN:
             mark = INLINE_OPEN[kid.tag]
             txt = inline(kid).strip()
