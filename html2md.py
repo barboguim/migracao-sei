@@ -64,7 +64,7 @@ def inline(node):
         if isinstance(kid, str):
             out.append(kid)
         elif kid.tag == "br":
-            out.append(" ")
+            out.append("<br>")
         elif kid.tag == "a":
             href = kid.attrs.get("href", "")
             out.append("[%s](%s)" % (inline(kid).strip(), href))

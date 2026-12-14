@@ -17,4 +17,5 @@ O Markdown não é editado à mão: ele sai do `index.html` por conversão, para
 Toda alteração de conteúdo é feita no HTML, e o `.md` é regerado em seguida.
 
 Os dados de carga (responsável, caixa atual, órgão autuador, tempo parado) refletem a leitura de
-30/11/2026 e envelhecem à medida que os processos são tratados.
+30/11/2026 e envelhecem à medida que os processos são tratados. A seção "Atualização", no início da nota,
+traz a situação em 14/12/2026; as listas originais foram mantidas.
