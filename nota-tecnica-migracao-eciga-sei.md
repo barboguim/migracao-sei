@@ -6,14 +6,15 @@
 
 ## Atualização · 14/12/2026 — O que falta fazer, por servidor
 
-Dos 83 processos desta nota, **35 ainda estão no UDU**, **24 saíram, mas precisam de conferência**, e 24 já foram para outros órgãos ou tiveram baixa. Procure seu nome:
+Revisada em 15/12, com os processos tratados desde a consulta.
 
-| Servidor | **A** Migrar (15) | **B** Devolver (20) | Conferir (24) |
+Dos 83 processos desta nota, **33 ainda estão no UDU**, **21 saíram, mas precisam de conferência**, e 29 já foram concluídos. Procure seu nome:
+
+| Servidor | **A** Migrar (13) | **B** Devolver (20) | Conferir (21) |
 |---|---|---|---|
-| Agnis | – | 9900020872/2026 | 9900027121/2026<br>9900055094/2026 |
+| Agnis | – | 9900020872/2026 | – |
 | Ana Paula | – | 9900094075/2026 | 9900005711/2026 |
 | Ana Stefany | 9900204580/2025<br>9900110483/2024 | 9900055665/2024<br>9900199278/2025 | – |
-| Guilherme | 9900198700/2025<br>9900209421/2025 | – | – |
 | Igor | 9900004806/2026 | – | 9900179451/2025<br>9900064309/2026<br>9900084985/2026<br>9900094419/2026 |
 | Larissa | 9900078764/2026<br>9900086408/2026 | 9900166250/2025<br>9900011248/2026 | 9900117456/2025<br>9900132369/2025<br>9900242813/2025 |
 | Leandro | 9900244721/2025 | 9900069186/2024<br>9900140556/2025<br>9900245016/2025 | 9900173072/2025<br>9900008190/2026<br>9900039730/2026<br>9900058075/2026 |
@@ -23,7 +24,6 @@ Dos 83 processos desta nota, **35 ainda estão no UDU**, **24 saíram, mas preci
 | Paula Linhares | 9900195009/2025 | 9900055156/2024 | 9900207200/2025<br>9900239675/2025<br>9900051540/2026<br>9900088111/2026 |
 | Pedro | 9900091464/2026<br>9900083324/2026 | 9900238472/2025 | – |
 | Thaisa | 9900224670/2025<br>9900083398/2026 | – | 9900235208/2025 |
-| Vitor | – | – | 9900084287/2026 |
 
 - **Migrar** e **Devolver**: ainda na nossa caixa, do mais antigo ao mais recente. Veja como migrar e como devolver.
 - **Conferir**: já saiu da nossa caixa. Confirme que a migração, a devolução ou a baixa foi concluída e atualize o registro.
